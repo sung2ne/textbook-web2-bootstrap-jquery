@@ -1,0 +1,26 @@
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/mixins";
+
+// 그라데이션 버튼 만들기
+.btn-gradient-primary {
+  @include button-variant(
+    $background: linear-gradient(45deg, $primary, lighten($primary, 15%)),
+    $border: $primary,
+    $hover-background: linear-gradient(45deg, darken($primary, 5%), $primary),
+    $hover-border: darken($primary, 5%)
+  );
+}
+
+// 커스텀 카드 스타일
+.card-elevated {
+  @include box-shadow(0 8px 25px rgba(0,0,0,0.15));
+  @include border-radius(12px);
+  border: none;
+  transition: transform 0.3s ease;
+  
+  &:hover {
+    transform: translateY(-5px);
+    @include box-shadow(0 12px 35px rgba(0,0,0,0.2));
+  }
+}

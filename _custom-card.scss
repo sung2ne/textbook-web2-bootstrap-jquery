@@ -1,0 +1,37 @@
+.custom-3d-card {
+  // 부트스트랩 카드 기본 스타일 상속
+  @extend .card;
+  
+  // 커스텀 속성
+  perspective: 1000px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  
+  // 부트스트랩 변수 활용
+  border-radius: var(--bs-border-radius-lg);
+  box-shadow: var(--bs-box-shadow);
+  
+  &:hover {
+    transform: rotateY(10deg) rotateX(5deg);
+    box-shadow: var(--bs-box-shadow-lg);
+  }
+  
+  .card-icon {
+    font-size: 3rem;
+    color: var(--bs-primary);
+    transition: transform 0.3s ease;
+    
+    .custom-3d-card:hover & {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+  
+  .card-title {
+    color: var(--bs-gray-900);
+    font-weight: var(--bs-font-weight-bold);
+  }
+  
+  .card-text {
+    color: var(--bs-gray-600);
+  }
+}

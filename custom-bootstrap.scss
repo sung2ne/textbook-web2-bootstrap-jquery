@@ -1,0 +1,26 @@
+// 필요한 부트스트랩 모듈만 import
+
+// 1. 필수 모듈 (반드시 포함)
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/root";
+
+// 2. 레이아웃 관련 (기본적으로 필요)
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+
+// 3. 실제 사용하는 컴포넌트만 선택
+@import "bootstrap/scss/nav";
+@import "bootstrap/scss/navbar";
+@import "bootstrap/scss/card";
+@import "bootstrap/scss/alert";
+@import "bootstrap/scss/buttons";
+
+// 4. 유틸리티 클래스 (필요한 것만)
+@import "bootstrap/scss/utilities";
+
+// 5. 반응형을 위한 미디어 쿼리
+@import "bootstrap/scss/helpers";
